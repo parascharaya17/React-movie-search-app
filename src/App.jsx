@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      
+      <h3>Movie Search Application</h3>
     </>
   )
 }
